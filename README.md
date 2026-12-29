@@ -1,5 +1,5 @@
-# Moved: this project is now [Dustpan](https://github.com/ObjSal/dustpan)
+# Moved: this project is now [Dustpan](https://github.com/ByteApps/dustpan)
 
-The Bitcoin Address Sweeper was renamed. Code: https://github.com/ObjSal/dustpan — App: https://objsal.github.io/dustpan/
+The Bitcoin Address Sweeper was renamed. Code: https://github.com/ByteApps/dustpan — App: https://dustpan.byteapps.com/
 
 This stub only preserves old `objsal.github.io/join-psbts` links (all paths redirect).
